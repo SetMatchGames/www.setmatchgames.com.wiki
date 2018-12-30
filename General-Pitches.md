@@ -2,25 +2,25 @@
 
 # Headlines
 
-## The community influence you've always wanted
+### The community influence you've always wanted
 
 New cards and balance changes made directly by the community
 
-## Game modes that never get stale
+### Game modes that never get stale
 
 Unlimited community-made game modes
 
-## Complete freedom for game designers
+### Complete freedom for game designers
 
 Open-source framework allows any card game, and eventually any game
 
-## Fair pay for creators
+### Fair pay for creators
 
 Decentralized market that rewards creators for all types of contributions
 
 # Elevator Pitch
 
-## Set Match Games
+### Set Match Games
 
 **Video games designed by their players**
 
